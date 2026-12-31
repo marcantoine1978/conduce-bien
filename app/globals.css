@@ -1,0 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap");
+@import "tailwindcss";
+@theme { --color-noche:#0b2344; --color-rojo:#c8102e; --color-niebla:#eef2f7; --font-sans:"Overpass",system-ui,sans-serif; }
+body { @apply bg-white text-noche antialiased; }
+:focus-visible { outline:3px solid var(--color-rojo); outline-offset:2px; }
